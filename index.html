@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MAWO Invest</title>
 <meta name="claude:search" content="Strona internetowa spółki deweloperskiej MAWO Invest z Gdańska. Przedstawia trzy obszary działania: inwestycje deweloperskie, komercjalizację lokali usługowych oraz przygotowanie gruntów pod zabudowę. Zawiera opis firmy, proces współpracy z właścicielami gruntów, portfel nieruchomości, lokale na wynajem i dane kontaktowe. Elegancki, nowoczesny układ w odcieniach grafitu, kamienia i bałtyckiej zieleni. Landing page, firmowa strona wizytówka, developer website.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:title" content="MAWO Invest · Spółka deweloperska, Gdańsk">
+<meta property="og:description" content="Inwestycje deweloperskie, komercjalizacja lokali usługowych i przygotowanie gruntów pod zabudowę w Gdańsku i na Pomorzu.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="description" content="MAWO Invest sp. z o.o. sp.k. – gdańska spółka deweloperska. Inwestycje, komercjalizacja lokali usługowych, przygotowanie gruntów.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -16,9 +22,9 @@
   --stone:#F1EFEA;
   --stone-deep:#E4E1DA;
   --mist:#9A9DA3;
-  --baltic:#1E5B57;
-  --baltic-deep:#133F3C;
-  --brass:#B9985A;
+  --baltic:#1D4F8C;
+  --baltic-deep:#0F2A4D;
+  --brass:#4C86C8;
   --line:rgba(21,24,28,.14);
   --font-display:"Instrument Serif",Georgia,"Times New Roman",serif;
   --font-body:"Albert Sans","Helvetica Neue",Arial,sans-serif;
@@ -56,19 +62,20 @@ section{padding:clamp(80px,10vw,140px) 0;border-top:1px solid var(--line)}
 .sec-head p.lead{font-size:clamp(18px,1.5vw,21px);color:var(--ink-soft);max-width:56ch}
 
 /* NAV */
-.nav{position:sticky;top:0;z-index:50;background:rgba(241,239,234,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav{position:sticky;top:0;z-index:50;background:#000;color:var(--stone);border-bottom:1px solid rgba(241,239,234,.12)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
 .brand{display:flex;align-items:center;gap:14px;font-family:var(--font-display);font-size:24px;letter-spacing:.02em}
-.brand .mark{width:34px;height:34px}
+.brand img{height:60px;width:auto;display:block}
 .brand small{font-family:var(--font-body);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--mist);display:block;margin-top:2px;font-weight:500}
 .menu{display:flex;gap:34px;list-style:none}
-.menu a{font-size:14px;font-weight:500;letter-spacing:.02em;position:relative;padding:6px 0}
-.menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--baltic);transition:width .3s}
+.menu a{font-size:14px;font-weight:500;letter-spacing:.02em;position:relative;padding:6px 0;color:rgba(241,239,234,.85)}
+.menu a:hover{color:#fff}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:#4FA3FF;transition:width .3s}
 .menu a:hover::after{width:100%}
 .nav-cta{display:flex;align-items:center;gap:16px}
-.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
-.burger span{display:block;width:18px;height:1.5px;background:var(--ink);transition:transform .3s,opacity .3s}
-.mobile{display:none;position:fixed;inset:76px 0 0 0;background:var(--stone);z-index:40;padding:40px var(--gutter);flex-direction:column;gap:8px}
+.burger{display:none;width:44px;height:44px;border:1px solid rgba(241,239,234,.3);border-radius:50%;background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:18px;height:1.5px;background:var(--stone);transition:transform .3s,opacity .3s}
+.mobile{display:none;position:fixed;inset:84px 0 0 0;background:var(--stone);z-index:40;padding:40px var(--gutter);flex-direction:column;gap:8px}
 .mobile a{font-family:var(--font-display);font-size:38px;padding:14px 0;border-bottom:1px solid var(--line)}
 body.menu-open .mobile{display:flex}
 body.menu-open .burger span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
@@ -210,10 +217,9 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-6.5px) rotate(-45
 .mail-topics a:hover{background:var(--ink);color:var(--stone);border-color:var(--ink)}
 
 /* FOOTER */
-footer{background:var(--ink);color:rgba(241,239,234,.75);padding:64px 0 36px;font-size:14px}
+footer{background:#000;color:rgba(241,239,234,.75);padding:64px 0 36px;font-size:14px}
 footer .top{display:grid;grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,2fr));gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(241,239,234,.14)}
-footer .brand{color:var(--stone)}
-footer .brand small{color:rgba(241,239,234,.5)}
+footer .foot-logo img{height:auto;width:min(100%,260px);display:block;margin-left:-14px}
 footer p{max-width:40ch;margin-top:18px}
 footer h5{font-family:var(--font-body);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:rgba(241,239,234,.5);margin-bottom:16px}
 footer ul{list-style:none;display:grid;gap:10px}
@@ -257,8 +263,7 @@ footer .legal{margin-top:18px;font-size:12px;line-height:1.6;color:rgba(241,239,
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="MAWO Invest, strona główna">
-      <svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect x="1" y="1" width="32" height="32" stroke="currentColor" stroke-width="1.2"/><path d="M8 25V9l9 10 9-10v16" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-      <span>MAWO Invest<small>Spółka deweloperska · Gdańsk</small></span>
+      <img src="img/logo.jpg" alt="MAWO" width="1299" height="753">
     </a>
     <nav aria-label="Główne">
       <ul class="menu">
@@ -270,7 +275,7 @@ footer .legal{margin-top:18px;font-size:12px;line-height:1.6;color:rgba(241,239,
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn" href="#kontakt">Kontakt <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4"/></svg></a>
+      <a class="btn light" href="#kontakt">Kontakt <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4"/></svg></a>
       <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -338,7 +343,7 @@ footer .legal{margin-top:18px;font-size:12px;line-height:1.6;color:rgba(241,239,
 <section class="services" id="uslugi">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">Zakres działania</p><h2>Trzy kompetencje, <em style="color:#C9B07A">jeden proces.</em></h2></div>
+      <div><p class="eyebrow">Zakres działania</p><h2>Trzy kompetencje, <em style="color:#7FB5F2">jeden proces.</em></h2></div>
       <p class="lead">Każdy etap życia nieruchomości wymaga innego warsztatu. Łączymy je pod jednym dachem, dlatego decyzje podejmowane na działce mają sens także dziesięć lat później, w pełni wynajętym parterze.</p>
     </div>
     <div class="svc-grid">
@@ -456,7 +461,7 @@ footer .legal{margin-top:18px;font-size:12px;line-height:1.6;color:rgba(241,239,
   <div class="wrap">
     <div>
       <p class="eyebrow">Dla właścicieli gruntów</p>
-      <h2>Masz działkę? Sprawdzimy, ile naprawdę <em style="color:#C9B07A">jest warta.</em></h2>
+      <h2>Masz działkę? Sprawdzimy, ile naprawdę <em style="color:#7FB5F2">jest warta.</em></h2>
       <p>Kupujemy grunty pod zabudowę mieszkaniową i usługową w Gdańsku i okolicach. Rozważamy także wspólne przedsięwzięcia, w których właściciel wnosi grunt, a my prowadzimy proces inwestycyjny. Pierwszą ocenę przygotowujemy bezpłatnie i bez zobowiązań.</p>
       <ul class="checks">
         <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="11" cy="11" r="10"/><path d="M6.5 11.5l3 3 6-7"/></svg><span>Działki z planem miejscowym, z warunkami zabudowy lub bez decyzji, również rolne w granicach miasta</span></li>
@@ -572,7 +577,7 @@ footer .legal{margin-top:18px;font-size:12px;line-height:1.6;color:rgba(241,239,
   <div class="wrap">
     <div class="top">
       <div>
-        <a class="brand" href="#top"><svg class="mark" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect x="1" y="1" width="32" height="32" stroke="currentColor" stroke-width="1.2"/><path d="M8 25V9l9 10 9-10v16" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>MAWO Invest<small>Spółka deweloperska · Gdańsk</small></span></a>
+        <a class="brand foot-logo" href="#top"><img src="img/logo-full.jpg" alt="MAWO – Nieruchomości, Inwestycje, Finanse" width="1319" height="857" loading="lazy"></a>
         <p>Inwestycje deweloperskie, komercjalizacja lokali usługowych i przygotowanie gruntów pod zabudowę w Gdańsku i na Pomorzu.</p>
       </div>
       <div><h5>Firma</h5><ul><li><a href="#firma">O firmie</a></li><li><a href="#uslugi">Zakres działania</a></li><li><a href="#proces">Jak pracujemy</a></li><li><a href="#realizacje">Nieruchomości</a></li></ul></div>
@@ -581,9 +586,9 @@ footer .legal{margin-top:18px;font-size:12px;line-height:1.6;color:rgba(241,239,
     </div>
     <div class="bottom">
       <span>© <span id="year">2026</span> MAWO Invest sp. z o.o. sp.k. Wszelkie prawa zastrzeżone.</span>
-      <span><a href="#polityka-prywatnosci">Polityka prywatności</a> · <a href="#rodo">Klauzula RODO</a></span>
+      <span><a href="polityka-prywatnosci.html">Polityka prywatności</a> · <a href="regulamin.html">Regulamin serwisu</a></span>
     </div>
-    <!-- UZUPEŁNIĆ: podlinkować politykę prywatności; zweryfikować wydział sądu w aktualnym odpisie KRS -->
+    <!-- Zweryfikować wydział sądu w aktualnym odpisie KRS -->
     <p class="legal">MAWO Invest spółka z ograniczoną odpowiedzialnością spółka komandytowa z siedzibą w Gdańsku, ul. Kołobrzeska 30, 80‑394 Gdańsk, wpisana do rejestru przedsiębiorców Krajowego Rejestru Sądowego prowadzonego przez Sąd Rejonowy Gdańsk‑Północ w Gdańsku, VII Wydział Gospodarczy KRS, pod numerem KRS 0000722625, NIP 5842769181, REGON 369695111. Komplementariusz: MAWO Invest sp. z o.o. (KRS 0000357826).</p>
   </div>
 </footer>
